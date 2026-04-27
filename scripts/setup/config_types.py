@@ -2,8 +2,6 @@ from dataclasses import dataclass, field
 from typing import Literal
 
 ProjectMode = Literal["new-site", "existing-site"]
-DeployProvider = Literal["vercel"]
-LeadProvider = Literal["webhook"]
 
 
 @dataclass

@@ -4,6 +4,7 @@ import sys
 
 required_files = [
     Path("scripts/setup/config_types.py"),
+    Path("scripts/setup/bootstrap.py"),
     Path("scripts/setup/write_config.py"),
     Path("scripts/setup/render_env_example.py"),
     Path("docs/configuration.md"),

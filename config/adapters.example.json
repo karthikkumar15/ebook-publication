@@ -1,8 +1,8 @@
 {
   "deploy": {
-    "provider": "vercel"
+    "provider": "choose-at-setup"
   },
   "leadCapture": {
-    "provider": "webhook"
+    "provider": "choose-at-setup"
   }
 }

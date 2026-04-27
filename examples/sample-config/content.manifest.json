@@ -1,0 +1,19 @@
+{
+  "ebooks": [
+    {
+      "slug": "sample-ai-skill-playbook",
+      "title": "Sample AI Skill Playbook",
+      "publicPdfPath": "/ebooks/sample-ai-skill-playbook/ebook.pdf",
+      "coverImage": "/ebooks/sample-ai-skill-playbook/cover.png",
+      "ogImage": "/ebooks/sample-ai-skill-playbook/og.png"
+    }
+  ],
+  "caseStudies": [
+    {
+      "slug": "sample-skill-acceleration",
+      "title": "Sample Skill Acceleration Case Study",
+      "thumbnail": "/case-studies/sample-skill-acceleration/thumbnail.png",
+      "ogImage": "/case-studies/sample-skill-acceleration/og.png"
+    }
+  ]
+}

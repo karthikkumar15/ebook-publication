@@ -10,7 +10,13 @@ Open the repo in Codex and point plugin discovery at `plugins/resource-publishin
 
 ## How first-run setup works
 
-Run the setup workflow skill or the setup runner to detect missing config, collect project inputs, and write normalized local config files.
+Run the setup workflow skill in Codex or the CLI bootstrap script:
+
+```bash
+python3 scripts/setup/bootstrap.py
+```
+
+Both flows are intended to collect project inputs and write normalized local config files.
 
 ## Where secrets go
 
