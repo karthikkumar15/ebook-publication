@@ -1,0 +1,12 @@
+{
+  "name": "resource-publishing-workflow",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "templates/starter-site"
+  ],
+  "scripts": {
+    "verify:layout": "python3 scripts/verify/check_repo_layout.py",
+    "verify:all": "python3 scripts/verify/run_all.py"
+  }
+}

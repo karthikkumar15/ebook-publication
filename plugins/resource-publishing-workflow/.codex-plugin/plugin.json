@@ -1,0 +1,8 @@
+{
+  "name": "resource-publishing-workflow",
+  "version": "0.1.0",
+  "description": "Reusable setup and publishing workflow for ebooks and case studies.",
+  "interface": {
+    "displayName": "Resource Publishing Workflow"
+  }
+}

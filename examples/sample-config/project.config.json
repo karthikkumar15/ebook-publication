@@ -1,0 +1,13 @@
+{
+  "projectMode": "new-site",
+  "site": {
+    "name": "Example Resource Library",
+    "productionUrl": "https://example.com"
+  },
+  "resources": {
+    "enabled": [
+      "ebooks",
+      "case-studies"
+    ]
+  }
+}
